@@ -4,6 +4,9 @@ Catalogue des épisodes de la série, installable sur téléphone (site statique
 Adresse prévue : https://www.wall2touch.com/jonas-mur-magique/
 
 ## Ajouter une vidéo
+Dépose le MP4 dans le dossier `videos/` du site, avec son nom actuel (…Episode03….mp4) : `videos.php` le trouve tout seul.
+
+Ou, pour une vidéo YouTube :
 Ouvre `videos.json` et colle le lien YouTube en face du numéro de l'épisode :
 
     "3": "https://youtu.be/xxxxxxxxxxx"

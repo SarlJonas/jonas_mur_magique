@@ -1,0 +1,2 @@
+Dépose ici les MP4 des épisodes, avec leur nom actuel (…Episode03….mp4).
+L'application les affiche toute seule. Ne dépose qu'une seule version par épisode.
