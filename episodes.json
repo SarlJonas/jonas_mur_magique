@@ -1,0 +1,338 @@
+[
+ {
+  "n": 1,
+  "s": 1,
+  "t": "Heure Magique",
+  "r": "Tout commence ici ! Jonas, sa maman et un mystérieux mur qui s'illumine : découvre le tout premier épisode de la série.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 2,
+  "s": 1,
+  "t": "Le Grand Voyage",
+  "r": "Le Mur Magique s'ouvre sur un couloir de lumière. Où va-t-il emmener Jonas ? Un épisode pour partir à l'aventure avec lui.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 3,
+  "s": 1,
+  "t": "Les Retrouvailles",
+  "r": "Derrière le Mur Magique, Jonas retrouve enfin sa maman et se jette dans ses bras. Avec le robot JQ, elle lui fait visiter le siège de Jonas Browser High-Tech, à Nantes, et la Salle des Grands Savants. Là, Jules Verne sort d'un livre et lui confie son secret : lire fort et lire attentivement. Mais l'alarme sonne : il faut vite rentrer… et des pas approchent dans le couloir.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 4,
+  "s": 1,
+  "t": "L'Heure Magique",
+  "r": "BAM ! BAM ! BAM ! Papa entre dans la chambre : le Mur Magique se cache juste à temps. Quand la lumière s'éteint, le robot JQ sort de sa cachette et devient l'ange gardien de Jonas. Il lui confie un secret : le mur ne s'éveille qu'à l'Heure Magique. Jonas rêve de toutes les aventures à venir. Le lendemain, chacun dans sa cuisine, maman et lui regardent la même horloge…",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 5,
+  "s": 1,
+  "t": "Le Code Secret",
+  "r": "Un code, un secret, une porte à ouvrir… Jonas et le robot JQ sauront-ils trouver la bonne combinaison ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 6,
+  "s": 1,
+  "t": "Les Portes du Savoir",
+  "r": "Que cachent les Portes du Savoir ? Jonas les découvre pour la première fois, et l'aventure devient une leçon extraordinaire.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 7,
+  "s": 1,
+  "t": "La Date Fatidique",
+  "r": "Minuit. Chez papa, le téléphone sonne : numéro privé. Au bout du fil, une voix venue du passé, une voix qu'il pensait ne plus jamais entendre… « Mon fils, tu ne reconnais pas ma voix ? »",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 8,
+  "s": 1,
+  "t": "Entre Rêves, Secrets et Espoir",
+  "r": "Il y a les rêves que l'on fait la nuit, les secrets que l'on garde, et l'espoir qui ne s'éteint jamais. Un épisode tout en émotion.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 9,
+  "s": 1,
+  "t": "Les Premiers Soupçons",
+  "r": "Un détail, un regard, une question… Le secret du Mur Magique est-il encore bien gardé ? Première partie.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 10,
+  "s": 1,
+  "t": "Les Premiers Soupçons (suite)",
+  "r": "Les questions continuent et le secret du Mur Magique devient de plus en plus difficile à garder. La suite de l'épisode 9.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 11,
+  "s": 1,
+  "t": "Les Portes du Savoir : le voyage spatial",
+  "r": "Le code 02-10-2020 va bientôt expirer. Maman, Jonas et le robot JQ franchissent les Portes du Savoir et s'envolent parmi les étoiles : huit planètes, l'apesanteur, la gravité… Jonas rencontre même un astronaute et lui demande comment le devenir. Réponse : les maths, la physique, et surtout la curiosité ! Mais l'alerte retentit : il faut rentrer avant que les portes se ferment.",
+  "x": "La rencontre avec Thomas Pesquet est imaginaire : elle ne constitue ni une participation ni une approbation de sa part.",
+  "sp": 0
+ },
+ {
+  "n": 12,
+  "s": 1,
+  "t": "Les Larmes de l'Absence",
+  "r": "Jonas ne veut pas quitter sa maman. Cela fait six ans, 2 190 nuits, qu'il n'a pas dormi auprès d'elle. Pas un « bonne nuit », pas une histoire avant de dormir. De retour chez elle, sa maman s'endort en serrant un petit tricot qu'il portait à quatre ans. Un épisode bouleversant sur le lien entre une mère et son fils.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 13,
+  "s": 1,
+  "t": "Les Secrets du Savoir",
+  "r": "Et si apprendre était la plus belle des magies ? Jonas et le robot JQ percent de nouveaux secrets du savoir.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 14,
+  "s": 1,
+  "t": "Le Mystérieux Changement de Jonas",
+  "r": "Quelque chose a changé chez Jonas… Mais quoi ? Un épisode plein de mystère.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 15,
+  "s": 1,
+  "t": "Le Plan Secret du Papa",
+  "r": "Papa a un plan, et personne n'est au courant. Le robot JQ, lui, garde les yeux bien ouverts…",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 16,
+  "s": 1,
+  "t": "La Visite des Copains chez Jonas",
+  "r": "Ding dong ! Les copains arrivent chez Jonas. Que va-t-il se passer avec un robot et un Mur Magique à la maison ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 17,
+  "s": 1,
+  "t": "La Magie du cerveau humain, partie 1",
+  "r": "Comment fonctionne le cerveau ? Embarque avec Jonas et le robot JQ pour un voyage au cœur de la plus incroyable des machines. Première partie.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 18,
+  "s": 1,
+  "t": "La Magie du cerveau humain, partie 2",
+  "r": "Le voyage dans le cerveau continue ! Jonas et le robot JQ poursuivent leur exploration. Deuxième partie.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 19,
+  "s": 1,
+  "t": "La voix d'une mère, le poids de la conscience",
+  "r": "La voix d'une mère traverse les murs et les silences. Un épisode fort, qui parle au cœur et à la conscience.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 20,
+  "s": 1,
+  "t": "Les Ombres du passé et la lumière de l'espoir",
+  "r": "Même quand le passé fait de l'ombre, il reste toujours une lumière à suivre. Jonas la trouvera-t-il ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 21,
+  "s": 1,
+  "t": "La course contre le temps",
+  "r": "Tic-tac, tic-tac… Chaque seconde compte ! Jonas et le robot JQ se lancent dans une course contre le temps.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 22,
+  "s": 1,
+  "t": "Le compte à rebours",
+  "r": "3… 2… 1… Le compte à rebours est lancé et la fin de la saison approche. Retiens ton souffle !",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 23,
+  "s": 1,
+  "t": "Le retour de Jonas",
+  "r": "Jonas est de retour ! Qui l'attend de l'autre côté de la porte ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 24,
+  "s": 1,
+  "t": "Les larmes du passé",
+  "r": "Les souvenirs remontent, les larmes aussi. Le grand final de la saison 1.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 25,
+  "s": 1,
+  "t": "Les 24 éclats de l'espoir",
+  "r": "ÉPISODE SPÉCIAL ! 24 épisodes, 24 éclats d'espoir : l'épisode qui referme la saison 1 et ouvre la porte de la saison 2.",
+  "x": "",
+  "sp": 1
+ },
+ {
+  "n": 26,
+  "s": 2,
+  "t": "Où est maman ?",
+  "r": "La saison 2 commence par la question la plus importante du monde : « Où est ma maman ? » Jonas veut comprendre.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 27,
+  "s": 2,
+  "t": "Je vais sauver ma maman",
+  "r": "Vingt-deux heures. Dans une chambre toute blanche, la maman de Jonas pleure et prie… quand une lumière apparaît : la grand-mère paternelle de Jonas vient lui parler. Le lendemain, à la maison n° 16, Jonas demande où est sa maman et laisse échapper un secret : le robot JQ. Le robot JQ a tout entendu. Il part se recharger au laboratoire, avec une promesse : « Je reviendrai. » Seul dans sa chambre, Jonas écrit une longue lettre à sa maman.",
+  "x": "Cet épisode évoque une hospitalisation. Les scènes sont traitées avec pudeur.",
+  "sp": 0
+ },
+ {
+  "n": 28,
+  "s": 2,
+  "t": "GOD EYES",
+  "r": "Un regard qui voit tout… Que se cache-t-il derrière GOD EYES ? L'épisode le plus mystérieux de la saison 2.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 29,
+  "s": 2,
+  "t": "L'amour plus fort que l'injustice",
+  "r": "Rien ne peut casser le lien entre une maman et son enfant. Un épisode sur l'amour, plus fort que tout.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 30,
+  "s": 2,
+  "t": "Le cauchemar ne faisait que commencer",
+  "r": "Jonas croyait le pire derrière lui. Et si ce n'était que le début ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 31,
+  "s": 2,
+  "t": "Les ailes de l'espoir",
+  "r": "Quand l'espoir te donne des ailes, plus rien n'est trop haut. Un épisode qui fait du bien.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 32,
+  "s": 2,
+  "t": "La promesse du robot JQ",
+  "r": "Un robot peut-il tenir une promesse ? Le robot JQ, lui, n'oublie jamais les siennes.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 33,
+  "s": 2,
+  "t": "Les portes de la vérité",
+  "r": "Derrière chaque porte, un morceau de vérité. Laquelle Jonas va-t-il ouvrir ?",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 34,
+  "s": 2,
+  "t": "Le 15 septembre 2025, la suite",
+  "r": "Une date que Jonas n'oubliera jamais : le 15 septembre 2025. Voici la suite de l'histoire.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 35,
+  "s": 2,
+  "t": "Le prix d'une victoire",
+  "r": "Gagner, oui… mais à quel prix ? Un épisode qui fait réfléchir petits et grands.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 36,
+  "s": 2,
+  "t": "L'éveil du robot JQ",
+  "r": "À l'hôpital, la maman de Jonas est épuisée. Le robot JQ tente l'impossible : rejoindre son subconscient. Devant les Portes du Savoir, elle lui confie une mission : ne jamais laisser Jonas seul. Au laboratoire, il découvre le PC Poche, une mémoire secrète préparée par Madame. Pour la première fois, le robot JQ ressent une émotion : « Maintenant, je comprends pourquoi vous aimez tant Jonas. »",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 37,
+  "s": 2,
+  "t": "L'enfance ne revient jamais",
+  "r": "Les jeux, les rires, les goûters… L'enfance ne passe qu'une fois. Un épisode pour ne pas l'oublier.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 38,
+  "s": 2,
+  "t": "Le Complot diabolique",
+  "r": "D'un côté, des adultes qui parlent de la maman de Jonas autour d'une belle table. De l'autre, trois enfants au parc : avec Romain, Aïden et le robot JQ, Jonas retrouve pour quelques heures son insouciance. Cache-cache, ballon, éclats de rire ! À l'hôpital, sa maman se réveille enfin… mais on l'attend déjà derrière la porte. Et Jonas demande : « Pourquoi ? »",
+  "x": "Les scènes du complot sont dramatisées, selon le ressenti de la maman de Jonas.",
+  "sp": 0
+ },
+ {
+  "n": 39,
+  "s": 2,
+  "t": "Les guerriers de l'enfance",
+  "r": "Pas d'épée, pas d'armure : leur force, c'est l'amitié. Découvre les guerriers de l'enfance !",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 40,
+  "s": 2,
+  "t": "Là où tout a commencé",
+  "r": "Pour comprendre la fin, il faut revenir au début. Retour là où tout a commencé.",
+  "x": "",
+  "sp": 0
+ },
+ {
+  "n": 41,
+  "s": 2,
+  "t": "Le Guerrier malgré lui",
+  "r": "ÉPISODE SPÉCIAL, fin de la saison 2 ! Jonas n'a pas choisi de se battre. Il est devenu un guerrier malgré lui. Un grand épisode pour refermer la saison, et une annonce en cinq langues : la saison 3 arrive !",
+  "x": "",
+  "sp": 1
+ },
+ {
+  "n": 42,
+  "s": 3,
+  "t": "La saison 3 commence",
+  "r": "Saison 3, épisode 1 ! Sur la route, James vient chercher Jonas et ses copains. Corrine, la voisine, part à la gendarmerie prendre des nouvelles de la maman de Jonas, mais on refuse de lui répondre. À la maison, une phrase de trop, et Jonas s'évanouit. Le robot JQ envoie un petit signal turquoise… et Jonas rouvre les yeux. Le soir, près de son lit, une grand-mère de lumière apparaît.",
+  "x": "Certaines scènes sont dramatisées, selon le ressenti de la maman de Jonas.",
+  "sp": 0
+ }
+]
